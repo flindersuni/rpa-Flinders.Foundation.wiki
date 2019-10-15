@@ -10,3 +10,4 @@ This activity will login to the Flinders Dashboard (Okta) using the username and
 |Environment|A flag indicating which Okta environment to use for the login attempt.|In|String||
 |ProcessSuccessful|A flag indicating if this workflow completed successfully or not.|Out|Boolean||
 |ProcessMessage|A message with information about the status of the workflow after it completes.|Out|String||
+|ActiveBrowser|A reference to the browser opened as part of the login process|Out|Browser||
