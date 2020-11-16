@@ -8,11 +8,6 @@ It is assumed that:
 - Your copy of UiPath Studio is correctly installed.
 - You have a working knowledge of [using Git with UiPath studio](https://docs.uipath.com/studio/docs/git-version-control).
 
-## Prerequisites ##
-
-The following points are required to use and compile the library.
-
-- A copy of the [Flinders.Foundation.Testing](https://github.com/flindersuni/rpa-Flinders.Foundation.Testing) library package is in a folder used as a [user defined package source](https://docs.uipath.com/studio/docs/managing-activities-packages).
 
 ## Setup the Flinders.Foundation project ##
 
@@ -20,18 +15,14 @@ To setup the project:
 
 1. Clone the Flinders.Foundation repository in UiPath.
 2. Open the project in UiPath studio.
-3. Copy the `ConstantValuesDist.xaml` file as `ConstantValues.xaml`.
-4. Update the values in the `ConstantValues.xaml` file to your organisation specific values. 
+
 
 ## Test the Flinders.Foundation library ##
 
 To test the library:
 
-1. Ensure the Flinders.Foundation.Testing package is available in a user defined package source.
-2. Create a configuration file with the appropriate values in the `..\Configuration\Flinders.Foundation` directory.
-3. Open the `InvokeTestSuite.xaml` workflow.
-4. Run the workflow.
-5. The results of the tests are stored in the `..\TestResults\Flinders.Foundation` directory.
+1. Ensure the required assets are defined and available in UiPath Orchestrator
+2. Run any of the tests in the TestCases directory
 
 ## Use the Flinders.Foundation library ##
 
